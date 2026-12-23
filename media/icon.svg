@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Tiny Aquarium">
+  <defs>
+    <clipPath id="fishBody">
+      <path d="M100 66 C92 44, 62 38, 42 58 Q37 66 42 74 C62 94, 92 88, 100 66 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- flat aqua tile -->
+  <rect width="128" height="128" rx="28" fill="#89DEE3"/>
+
+  <!-- sand at the bottom -->
+  <path d="M0 103 C24 93, 42 102, 64 100 C88 98, 104 104, 128 98 L128 128 L0 128 Z" fill="#F4E1B8"/>
+
+  <!-- bubbles -->
+  <circle cx="98" cy="28" r="5" fill="#FFFFFF" fill-opacity="0.78"/>
+  <circle cx="108" cy="42" r="3" fill="#FFFFFF" fill-opacity="0.68"/>
+  <circle cx="89" cy="18" r="2.2" fill="#FFFFFF" fill-opacity="0.62"/>
+  <circle cx="112" cy="20" r="1.6" fill="#FFFFFF" fill-opacity="0.5"/>
+
+  <!-- tail -->
+  <path d="M44 64 C32 50, 20 36, 12 38 C16 52, 16 76, 12 90 C20 92, 32 78, 44 64 Z" fill="#FF7B3C"/>
+
+  <!-- top fin -->
+  <path d="M58 43 Q67 23 82 38 Q70 41 58 43 Z" fill="#FF7B3C"/>
+
+  <!-- body -->
+  <path d="M100 66 C92 44, 62 38, 42 58 Q37 66 42 74 C62 94, 92 88, 100 66 Z" fill="#FF9D57"/>
+  <g clip-path="url(#fishBody)">
+    <ellipse cx="70" cy="76" rx="26" ry="14" fill="#FFE3C4"/>
+    <ellipse cx="55" cy="53" rx="11" ry="8" fill="#FFB470" fill-opacity="0.7"/>
+  </g>
+
+  <!-- side fin -->
+  <path d="M62 67 Q73 60 81 68 Q74 79 63 75 Z" fill="#FFC28F"/>
+
+  <!-- cheek -->
+  <circle cx="79" cy="68" r="3.4" fill="#FF7A8A" fill-opacity="0.32"/>
+
+  <!-- eye -->
+  <circle cx="87" cy="56" r="4.4" fill="#24333C"/>
+  <circle cx="88.4" cy="54.5" r="1.5" fill="#FFFFFF"/>
+
+  <!-- tiny mouth -->
+  <path d="M94 70 Q96 72 98 70" fill="none" stroke="#B85A22" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

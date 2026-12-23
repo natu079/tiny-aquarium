@@ -1,0 +1,5 @@
+{
+  "displayName": "Tiny Aquarium — 小さな水槽",
+  "description": "A tiny, calming aquarium that lives in a VS Code tab. Drop food, add fish, and take a quiet little break.",
+  "command.open": "Open Tiny Aquarium"
+}

@@ -1,51 +1,39 @@
-# 小さな水槽
+# 小さな水槽 — Tiny Aquarium
 
-NATUNOA Studio の VS Code 拡張です。
-`vsc-extensions/starter` から生成しました。
+Visual Studio Marketplace: <https://marketplace.visualstudio.com/items?itemName=natunoastudio.tiny-aquarium>
 
-## 開発
+VS Code のタブで魚がゆっくり泳ぐ、癒し系の水槽拡張です。作業の合間にひと息つきたいときにどうぞ。
 
-```sh
-npm install
-npm run build
-```
+![小さな水槽](docs/images/aquarium.png)
 
-VS Code でこのフォルダを開いて **F5** を押すと、Extension Development Host で動作確認できます。
+## できること
 
-その他のコマンド:
+- やわらかい色の水槽と、7 色の魚たちがゆったり泳ぐ
+- 水面をクリックすると餌が落ちて、魚が集まって食べに来る
+- 「餌をあげる」「魚を増やす」ボタン (魚は最大 12 匹)
+- 泡・ゆれる水草・光の筋・砂利などのやさしいアニメーション
+- ステータスバーの 🐠 をクリックしても開ける
+- オフライン・通信なし・画像素材なしの軽量設計
 
-```sh
-npm run watch       # 変更を監視して自動ビルド
-npm run typecheck   # 型チェックのみ
-npm run package     # .vsix を生成
-npm run publish     # Marketplace へ公開（要 vsce login / PAT）
-npm run clean       # dist/ と .vsix を削除
-```
+![魚を増やした水槽](docs/images/aquarium-fish.png)
 
-## コマンド
+## 使い方
 
-- `tiny-aquarium.helloWorld` — 動作確認用の挨拶
+1. コマンドパレットから **Tiny Aquarium: 小さな水槽を開く** を実行
+2. ステータスバーの 🐠 をクリック
+3. 水面をクリックして餌をあげる
+4. 「魚を増やす」で魚を追加 (最大 12 匹)
 
-## 公開
+## 対応環境
 
-Marketplace Publisher: `NATUNOAStudio`（NATUNOA Studio）
+- VS Code 1.102 以降
+- 仮想ワークスペース・信頼できないワークスペースでも動作
 
-- 管理画面: <https://marketplace.visualstudio.com/manage/publishers/NATUNOAStudio>
-- Azure DevOps: <https://dev.azure.com/natunoa-studio/>
+## メモ
 
-### 手動アップロード
+- 水槽の状態は保存されません (タブを閉じると初期状態に戻ります)
+- アニメーションは OS の「視差効果を減らす」(`prefers-reduced-motion`) 設定時にゆっくりになります
 
-```sh
-npm run package
-```
+---
 
-できた `.vsix` を管理画面からアップロードします。
-
-### CLI
-
-```sh
-npx vsce login NATUNOAStudio
-npm run publish
-```
-
-PAT は Azure DevOps のユーザー設定で **Marketplace（Manage）** スコープで発行します。
+*NATUNOA Studio / natu079*
